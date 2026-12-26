@@ -1,0 +1,7 @@
+{
+  "version": 1, "kind": "plugin", "name": "Decision review",
+  "description": "Compose a review prompt without starting a program.",
+  "panels": [{"title": "Notes", "actions": [
+    {"label": "List decisions", "prompt": "List decisions in these notes. Separate proposals from decisions."}
+  ]}]
+}

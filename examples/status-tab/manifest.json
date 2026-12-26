@@ -1,0 +1,11 @@
+{
+  "schema_version": 1, "id": "sample-status", "name": "Status tab",
+  "version": "1.0.0", "description": "A local counter rendered by FoxStudio.",
+  "kind": "workspace", "category": "Examples", "icon": "puzzle",
+  "entry": "runtime:sample-status", "entrypoint": "bin/status-tab",
+  "ui_entrypoint": "workspace", "enabled_by_default": false,
+  "platforms": ["darwin"], "architectures": ["arm64"],
+  "min_core_version": "1.3.0", "extension_api_version": "1.0",
+  "capabilities": ["workspace", "workspace.events"],
+  "permissions": ["workspace.register"]
+}
