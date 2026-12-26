@@ -12,6 +12,12 @@ Run a local GGUF language model, talk to an API provider, or give an AI agent a 
 
 **Trying the [1.3.1 pre-release](https://github.com/Daniil2K6/Fox_studio/releases/tag/v1.3.1)?** On a clean install, put GGUF files in `~/FoxStudio/Models`. Existing configured libraries stay in place. Use the shield beside **New chat** for an encrypted conversation, or [import ordinary chat text](docs/install.md#from-another-foxstudio-profile) from another profile.
 
+### Screenshots
+
+![FoxStudio 1.3.1 on Apple Silicon: new chat and encrypted-chat shield](docs/screenshots/foxstudio-1.3.1-first-launch.png)
+
+*Actual 1.3.1 pre-release, clean test profile.* [View an upgraded profile with a demonstration conversation](docs/screenshots/foxstudio-1.3.1-upgraded-profile.png).
+
 ### Choose a workflow
 
 | If you want to… | Start here |
