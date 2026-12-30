@@ -6,17 +6,20 @@ Run a local GGUF language model, talk to an API provider, or give an AI agent a 
 
 ### Get started
 
-1. **Apple Silicon Mac, macOS 13.3+:** download the macOS ARM64 ZIP and its checksum from [Releases](https://github.com/Daniil2K6/Fox_studio/releases). For a stable build choose [1.3.0](https://github.com/Daniil2K6/Fox_studio/releases/tag/v1.3.0). **Windows x64:** use [1.2.0](https://github.com/Daniil2K6/Fox_studio/releases/tag/v1.2.0); these 1.3-series instructions describe the Mac build.
-2. [Verify the download and open the app](docs/install.md). No Git checkout or separate inference service is required.
-3. In the model manager, select a folder containing a compatible GGUF or connect a cloud API provider. Enable a model, select it in a new chat and send a short message. For local inference, start with a model that fits available memory.
+1. **Apple Silicon Mac, macOS 13.3+:** download [FoxStudio 1.4.0](https://github.com/Daniil2K6/Fox_studio/releases/tag/v1.4.0), the macOS ARM64 ZIP and SHA256SUMS. **Windows x64:** use [1.2.0](https://github.com/Daniil2K6/Fox_studio/releases/tag/v1.2.0); 1.4 is currently Mac only.
+2. [Verify the download and open the app](docs/install.md). No Git checkout or separate inference service is required. The bundle is ad-hoc signed, not Apple-notarized.
+3. In the model manager, select a folder containing a compatible GGUF or connect a cloud API provider. Enable a model, select it in a new chat and send a short message. On a clean Mac, the default model library is in FoxStudio_Data/Models in your home directory.
 
-**Trying the [1.3.1 pre-release](https://github.com/Daniil2K6/Fox_studio/releases/tag/v1.3.1)?** On a clean install, put GGUF files in `~/FoxStudio/Models`. Existing configured libraries stay in place. Use the shield beside **New chat** for an encrypted conversation, or [import ordinary chat text](docs/install.md#from-another-foxstudio-profile) from another profile.
+### What's new in 1.4
 
-### Screenshots
+- Chat, Work and Agent modes are separate from permission profiles.
+- Settings, model catalog and extension manager have been reorganized.
+- A task can receive additional messages while it runs; inspect confirmed tool results before relying on them.
+- Model context recommendations, reusable compatible context and external engine support have been improved.
 
-![FoxStudio 1.3.1 on Apple Silicon: new chat and encrypted-chat shield](docs/screenshots/foxstudio-1.3.1-first-launch.png)
+The bundled inference helper is the reviewed llama.cpp b13526 pin; newer engine-specific model architectures and optional external runtimes may require a compatible separately installed component. Private integrations and model weights are not included. Release-specific limits are in the release notes.
 
-*Actual 1.3.1 pre-release, clean test profile.* [View an upgraded profile with a demonstration conversation](docs/screenshots/foxstudio-1.3.1-upgraded-profile.png).
+[Historical 1.3.1 screenshots](https://github.com/Daniil2K6/Fox_studio/releases/tag/v1.3.1) do not represent the current interface.
 
 ### Choose a workflow
 

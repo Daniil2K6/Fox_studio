@@ -16,4 +16,4 @@
 
 **Working with a long-running task.** Read the tool activity to distinguish “the model answered” from “the tool finished.” A follow-up can add a constraint while work is under way. Check what actually ran before repeating a file operation after a disconnect.
 
-**Version boundaries.** The 1.3-series Mac client and the 1.2 Windows release are not a feature-parity promise. Development branches, design mockups, optional external tools and third-party catalogs are not evidence that a feature ships. For exact artifacts and known limits, read the notes attached to the version you downloaded.
+**Version boundaries.** The 1.4-series Mac client and the 1.2 Windows release are not a feature-parity promise. Development branches, design mockups, optional external tools and third-party catalogs are not evidence that a feature ships. For exact artifacts and known limits, read the notes attached to the version you downloaded.
